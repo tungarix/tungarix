@@ -8,7 +8,7 @@
   <a href="https://github.com/tungarix/habit-tracker"><b>Habit Tracker</b></a> &nbsp; / &nbsp;
   <a href="https://github.com/tungarix/dosya-dolabi"><b>Dosya Dolabı</b></a> &nbsp; / &nbsp;
   <a href="https://aktenak.tech/en/"><b>Aktenak</b></a> &nbsp; / &nbsp;
-  <a href="https://x.com/aktenakstudio"><b>X</b></a> &nbsp; / &nbsp;
+  <a href="https://x.com/tungarix"><b>X</b></a> &nbsp; / &nbsp;
   <a href="https://github.com/tungarix/takvim/issues"><b>Feedback</b></a>
 </p>
 
@@ -59,7 +59,7 @@ This is where my tools live in the open: download them, read the code, and tell 
 
 **No account, no internet needed, one file.** A desktop calendar for Windows with day, week and month views, recurring events, tasks you can drop onto the calendar, reminders, and `.ics` import and export. Built with Python + pywebview; your data lives in a local SQLite file. Interface in Turkish or English, light or dark.
 
-**New in 1.10.0: optional automatic updates.** The app asks once on first launch and makes no network request until you answer. If you say yes, it asks GitHub for the latest version at most once a day (no account, no data sent), always asks before installing, checks the download against the published SHA-256 and rolls back if a step fails. Versions up to 1.9.0 need one manual update.
+**New in 1.11.0: public holidays and a fresh look.** Türkiye's national and religious holidays show as a strip in month, week and day views (display only, never written to your calendar, `.ics` or sync; can be turned off in Settings). Month cells are now rounded cards and forms are grouped. Optional automatic updates (since 1.10.0) stay off until you say yes, always ask before installing and check the download against the published SHA-256.
 
 <p align="center">
   <a href="https://github.com/tungarix/takvim">
@@ -91,6 +91,8 @@ This is where my tools live in the open: download them, read the code, and tell 
 </p>
 
 Try it and tell me what's missing or broken: [open an issue](https://github.com/tungarix/habit-tracker/issues), or read more on the [product page](https://aktenak.tech/en/projects/habit-tracker/).
+
+**Now also on Android.** [Habit Tracker (Android)](https://github.com/tungarix/habit-tracker-mobil) shares the desktop app's core: no account, no cloud, and it syncs with the desktop by file or over Wi-Fi with a QR code. Sideload-only APK, early access (0.x). [Download the APK](https://github.com/tungarix/habit-tracker-mobil/releases/latest).
 
 | Topic | In short |
 | :--- | :--- |
