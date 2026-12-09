@@ -14,7 +14,7 @@
 
 <br>
 
-I'm **Arda**, a.k.a. **Tungarix**. I'm an Electrical & Electronics Engineering student and co-founder of **[Aktenak](https://aktenak.tech/en/)**, a two-person software studio, where I handle the code and systems side.
+I'm **Arda**, a.k.a. **Tungarix**. I'm an Electrical & Electronics Engineering student and co-founder of **[Aktenak](https://aktenak.tech/en/)**, a two-person software studio, where I look after everything from code to product.
 
 This is where my tools live in the open: download them, read the code, and tell me when something breaks.
 
