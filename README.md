@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/Aktenak/kagan"><b>Kağan</b></a> &nbsp; / &nbsp;
   <a href="https://github.com/Aktenak/pati"><b>Pati</b></a> &nbsp; / &nbsp;
   <a href="https://github.com/tungarix/takvim"><b>Takvim</b></a> &nbsp; / &nbsp;
   <a href="https://github.com/tungarix/habit-tracker"><b>Habit Tracker</b></a> &nbsp; / &nbsp;
@@ -49,7 +50,19 @@ This is where my tools live in the open: download them, read the code, and tell 
   </tr>
 </table>
 
-## New: Pati
+## New: Kağan
+
+**A Turkish AI assistant that runs on your own computer.** It downloads Aktenak's own 4B model, Yıldırım, from inside the app (or uses your own GGUF file or a local server), searches your notes when you ask and checks with you before deleting a file. No account; chats stay on your PC. Windows, Turkish interface. Trial release (v0.1.0), so far tested on a single PC with an NVIDIA card. Free for noncommercial use; the source is closed for now.
+
+<p align="center">
+  <a href="https://github.com/Aktenak/kagan">
+    <img src="https://raw.githubusercontent.com/Aktenak/kagan/main/gorsel/ekran.png" width="100%" alt="Kağan's window: chat list on the left, the chat in the middle, and an approval card for deleting a file on the right.">
+  </a>
+</p>
+
+**[Download for Windows →](https://github.com/Aktenak/kagan/releases/latest)** · [Project page](https://aktenak.tech/en/projects/kagan/) · [Model benchmarks](https://aktenak.tech/en/yildirim-benchmark/)
+
+## Also new: Pati
 
 **A desktop companion that lives on your screen.** It talks with a local AI (llama.cpp, Ollama or LM Studio), remembers you in plain Markdown notes, opens apps, handles small file tasks and reminds you to take breaks. No ads, no tracking; the AI runs on your own computer. Windows, Electron, MIT. Latest: v0.5.9.
 
