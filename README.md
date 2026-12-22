@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/tungarix/pati"><b>Pati</b></a> &nbsp; / &nbsp;
+  <a href="https://github.com/Aktenak/pati"><b>Pati</b></a> &nbsp; / &nbsp;
   <a href="https://github.com/tungarix/takvim"><b>Takvim</b></a> &nbsp; / &nbsp;
   <a href="https://github.com/tungarix/habit-tracker"><b>Habit Tracker</b></a> &nbsp; / &nbsp;
-  <a href="https://github.com/tungarix/dosya-dolabi"><b>Dosya Dolabı</b></a> &nbsp; / &nbsp;
+  <a href="https://github.com/Aktenak/dosya-dolabi"><b>Dosya Dolabı</b></a> &nbsp; / &nbsp;
   <a href="https://aktenak.tech/en/"><b>Aktenak</b></a> &nbsp; / &nbsp;
   <a href="https://x.com/tungarix"><b>X</b></a> &nbsp; / &nbsp;
   <a href="https://github.com/tungarix/takvim/issues"><b>Feedback</b></a>
@@ -36,9 +36,9 @@ This is where my tools live in the open: download them, read the code, and tell 
     </td>
     <td width="25%" valign="top">
       <sub>03 / COMPANION</sub>
-      <h3><a href="https://github.com/tungarix/pati">Pati</a></h3>
+      <h3><a href="https://github.com/Aktenak/pati">Pati</a></h3>
       <p>A desktop companion that lives on your screen, talks with a local AI and remembers you. No ads, no tracking.</p>
-      <p><a href="https://github.com/tungarix/pati/releases/latest"><b>Download for Windows →</b></a></p>
+      <p><a href="https://github.com/Aktenak/pati/releases/latest"><b>Download for Windows →</b></a></p>
     </td>
     <td width="25%" valign="top">
       <sub>04 / STUDIO</sub>
@@ -51,9 +51,9 @@ This is where my tools live in the open: download them, read the code, and tell 
 
 ## New: Pati
 
-**A desktop companion that lives on your screen.** It talks with a local AI (llama.cpp, Ollama or LM Studio), remembers you in plain Markdown notes, opens apps, handles small file tasks and reminds you to take breaks. No ads, no tracking; the AI runs on your own computer. Windows, Electron, MIT. Latest: v0.5.7.
+**A desktop companion that lives on your screen.** It talks with a local AI (llama.cpp, Ollama or LM Studio), remembers you in plain Markdown notes, opens apps, handles small file tasks and reminds you to take breaks. No ads, no tracking; the AI runs on your own computer. Windows, Electron, MIT. Latest: v0.5.9.
 
-**[Download for Windows →](https://github.com/tungarix/pati/releases/latest)** · [Project page](https://aktenak.tech/en/projects/pati/) · [Fan packs](https://github.com/tungarix/pati-fan-packs)
+**[Download for Windows →](https://github.com/Aktenak/pati/releases/latest)** · [Project page](https://aktenak.tech/en/projects/pati/) · [Fan packs](https://github.com/Aktenak/pati-fan-packs)
 
 ## On the workbench: Takvim
 
@@ -109,12 +109,12 @@ Try it and tell me what's missing or broken: [open an issue](https://github.com/
 **Your files, sorted into real folders.** An Android app, designed for tablets and responsive on phones, that sorts PDFs, slides and documents into categories that are actual folders on the device. New downloads land in an inbox, categories nest, every file has a preview so you can recognize it even when its name says nothing, and there is undo plus a 30-day trash. Turkish interface, sideload-only APK, built with Flutter.
 
 <p align="center">
-  <a href="https://github.com/tungarix/dosya-dolabi">
-    <img src="https://raw.githubusercontent.com/tungarix/dosya-dolabi/main/docs/screenshot.jpg" width="100%" alt="Dosya Dolabı's inbox with sample files: a category tree on the left, file cards with previews of a spreadsheet, a document, slides and PDFs on the right.">
+  <a href="https://github.com/Aktenak/dosya-dolabi">
+    <img src="https://raw.githubusercontent.com/Aktenak/dosya-dolabi/main/docs/screenshot.jpg" width="100%" alt="Dosya Dolabı's inbox with sample files: a category tree on the left, file cards with previews of a spreadsheet, a document, slides and PDFs on the right.">
   </a>
 </p>
 
-**Early access.** Checked in an Android 15 tablet emulator and on a real device with no problems so far; more testers on other devices are the point: [open an issue](https://github.com/tungarix/dosya-dolabi/issues) or [download the APK](https://github.com/tungarix/dosya-dolabi/releases/latest).
+**Early access.** Checked in an Android 15 tablet emulator and on a real device with no problems so far; more testers on other devices are the point: [open an issue](https://github.com/Aktenak/dosya-dolabi/issues) or [download the APK](https://github.com/Aktenak/dosya-dolabi/releases/latest).
 
 | Topic | In short |
 | :--- | :--- |
