@@ -52,7 +52,7 @@ This is where my tools live in the open: download them, read the code, and tell 
 
 ## New: Kağan
 
-**A Turkish AI assistant that runs on your own computer.** It downloads Aktenak's own 4B model, Yıldırım, from inside the app (or uses your own GGUF file or a local server), searches your notes when you ask and checks with you before deleting a file. No account; chats stay on your PC. Windows, Turkish interface. Trial release (v0.1.0), so far tested on a single PC with an NVIDIA card. Free for noncommercial use; the source is closed for now.
+**A Turkish AI assistant that runs on your own computer.** It downloads Aktenak's own 4B model, Yıldırım, from inside the app (or uses your own GGUF file or a local server), searches your notes when you ask and checks with you before deleting a file. No account; chats stay on your PC. Windows, Turkish interface. Trial release (v0.3.1), so far tested on a single PC with an NVIDIA card. Free to use, including at work, but not to build a competing product ([PolyForm Shield](https://github.com/Aktenak/kagan/blob/main/LICENSE.md)); the source code is on GitHub. The Yıldırım model is licensed separately (CC BY-NC 4.0, no commercial use).
 
 <p align="center">
   <a href="https://github.com/Aktenak/kagan">
