@@ -5,12 +5,12 @@
 <p align="center">
   <a href="https://github.com/Aktenak/kagan"><b>Kağan</b></a> &nbsp; / &nbsp;
   <a href="https://github.com/Aktenak/pati"><b>Pati</b></a> &nbsp; / &nbsp;
-  <a href="https://github.com/tungarix/takvim"><b>Takvim</b></a> &nbsp; / &nbsp;
-  <a href="https://github.com/tungarix/habit-tracker"><b>Habit Tracker</b></a> &nbsp; / &nbsp;
+  <a href="https://github.com/Aktenak/takvim"><b>Takvim</b></a> &nbsp; / &nbsp;
+  <a href="https://github.com/Aktenak/habit-tracker"><b>Habit Tracker</b></a> &nbsp; / &nbsp;
   <a href="https://github.com/Aktenak/dosya-dolabi"><b>Dosya Dolabı</b></a> &nbsp; / &nbsp;
   <a href="https://aktenak.tech/en/"><b>Aktenak</b></a> &nbsp; / &nbsp;
   <a href="https://x.com/tungarix"><b>X</b></a> &nbsp; / &nbsp;
-  <a href="https://github.com/tungarix/takvim/issues"><b>Feedback</b></a>
+  <a href="https://github.com/Aktenak/takvim/issues"><b>Feedback</b></a>
 </p>
 
 <br>
@@ -25,15 +25,15 @@ This is where my tools live in the open: download them, read the code, and tell 
   <tr>
     <td width="25%" valign="top">
       <sub>01 / CALENDAR</sub>
-      <h3><a href="https://github.com/tungarix/takvim">Takvim</a></h3>
+      <h3><a href="https://github.com/Aktenak/takvim">Takvim</a></h3>
       <p>A local-first desktop calendar. No account, no internet needed: your data stays on your machine.</p>
-      <p><a href="https://github.com/tungarix/takvim/releases/latest"><b>Download for Windows →</b></a></p>
+      <p><a href="https://github.com/Aktenak/takvim/releases/latest"><b>Download for Windows →</b></a></p>
     </td>
     <td width="25%" valign="top">
       <sub>02 / HABITS</sub>
-      <h3><a href="https://github.com/tungarix/habit-tracker">Habit Tracker</a></h3>
+      <h3><a href="https://github.com/Aktenak/habit-tracker">Habit Tracker</a></h3>
       <p>A local-first habit tracker. Habits, mood, tasks and focus sessions in one panel.</p>
-      <p><a href="https://github.com/tungarix/habit-tracker/releases/latest"><b>Download for Windows →</b></a></p>
+      <p><a href="https://github.com/Aktenak/habit-tracker/releases/latest"><b>Download for Windows →</b></a></p>
     </td>
     <td width="25%" valign="top">
       <sub>03 / COMPANION</sub>
@@ -75,14 +75,14 @@ This is where my tools live in the open: download them, read the code, and tell 
 **New in 1.11.0: public holidays and a fresh look.** Türkiye's national and religious holidays show as a strip in month, week and day views (display only, never written to your calendar, `.ics` or sync; can be turned off in Settings). Month cells are now rounded cards and forms are grouped. Optional automatic updates (since 1.10.0) stay off until you say yes, always ask before installing and check the download against the published SHA-256.
 
 <p align="center">
-  <a href="https://github.com/tungarix/takvim">
-    <img src="https://raw.githubusercontent.com/tungarix/takvim/master/docs/screenshot.png" width="100%" alt="Takvim's week view: a mini month calendar and calendar list on the left, color-coded event blocks on the right.">
+  <a href="https://github.com/Aktenak/takvim">
+    <img src="https://raw.githubusercontent.com/Aktenak/takvim/master/docs/screenshot.png" width="100%" alt="Takvim's week view: a mini month calendar and calendar list on the left, color-coded event blocks on the right.">
   </a>
 </p>
 
-**It's looking for its first real users.** Try it and tell me what's missing or broken: [open an issue](https://github.com/tungarix/takvim/issues), or read more on the [product page](https://aktenak.tech/en/projects/takvim/).
+**It's looking for its first real users.** Try it and tell me what's missing or broken: [open an issue](https://github.com/Aktenak/takvim/issues), or read more on the [product page](https://aktenak.tech/en/projects/takvim/).
 
-**Now also on Android.** [Takvim (Android)](https://github.com/tungarix/takvim-mobil) is the phone version: offline and account-free. Its network use is an optional Wi-Fi pairing with the desktop app and, since 0.4.0, an optional update check (off until you choose it; downloads are Wi-Fi-only by default and Android's own signature check has the last word). Pairing works like this: scan a QR code shown on the desktop with your phone's camera and the two devices sync directly over the same Wi-Fi, encrypted and pinned to the QR's certificate fingerprint, with a confirmation on both sides (no server, no cloud). Syncing by moving a file still works too. Sideload-only APK, early access (0.x). [Download the APK](https://github.com/tungarix/takvim-mobil/releases/latest).
+**Now also on Android.** [Takvim (Android)](https://github.com/Aktenak/takvim-mobil) is the phone version: offline and account-free. Its network use is an optional Wi-Fi pairing with the desktop app and, since 0.4.0, an optional update check (off until you choose it; downloads are Wi-Fi-only by default and Android's own signature check has the last word). Pairing works like this: scan a QR code shown on the desktop with your phone's camera and the two devices sync directly over the same Wi-Fi, encrypted and pinned to the QR's certificate fingerprint, with a confirmation on both sides (no server, no cloud). Syncing by moving a file still works too. Sideload-only APK, early access (0.x). [Download the APK](https://github.com/Aktenak/takvim-mobil/releases/latest).
 
 | Topic | In short |
 | :--- | :--- |
@@ -98,14 +98,14 @@ This is where my tools live in the open: download them, read the code, and tell 
 **No account, no server.** A desktop habit tracker: daily check-ins, a 30-day heat strip per habit, a Pomodoro focus timer, weekly tasks, mood tracking, a classic monthly grid view, and streak/completion stats — including a mood-to-completion correlation. Runs from the system tray, has keyboard shortcuts (`Ctrl+1..4` tabs, `Ctrl+N` new habit), an optional start-at-login toggle, an evening reminder if you haven't checked in yet, and a daily automatic local backup. Built with Flutter; your data lives in a local SQLite database.
 
 <p align="center">
-  <a href="https://github.com/tungarix/habit-tracker">
-    <img src="https://raw.githubusercontent.com/tungarix/habit-tracker/master/docs/screenshot.png" width="100%" alt="Habit Tracker's daily panel: today's habits and mood picker on the left, 30-day heat strips in the middle, a focus timer and weekly tasks on the right.">
+  <a href="https://github.com/Aktenak/habit-tracker">
+    <img src="https://raw.githubusercontent.com/Aktenak/habit-tracker/master/docs/screenshot.png" width="100%" alt="Habit Tracker's daily panel: today's habits and mood picker on the left, 30-day heat strips in the middle, a focus timer and weekly tasks on the right.">
   </a>
 </p>
 
-Try it and tell me what's missing or broken: [open an issue](https://github.com/tungarix/habit-tracker/issues), or read more on the [product page](https://aktenak.tech/en/projects/habit-tracker/).
+Try it and tell me what's missing or broken: [open an issue](https://github.com/Aktenak/habit-tracker/issues), or read more on the [product page](https://aktenak.tech/en/projects/habit-tracker/).
 
-**Now also on Android.** [Habit Tracker (Android)](https://github.com/tungarix/habit-tracker-mobil) shares the desktop app's core: no account, no cloud, and it syncs with the desktop by file or over Wi-Fi with a QR code. Sideload-only APK, early access (0.x). [Download the APK](https://github.com/tungarix/habit-tracker-mobil/releases/latest).
+**Now also on Android.** [Habit Tracker (Android)](https://github.com/Aktenak/habit-tracker-mobil) shares the desktop app's core: no account, no cloud, and it syncs with the desktop by file or over Wi-Fi with a QR code. Sideload-only APK, early access (0.x). [Download the APK](https://github.com/Aktenak/habit-tracker-mobil/releases/latest).
 
 | Topic | In short |
 | :--- | :--- |
