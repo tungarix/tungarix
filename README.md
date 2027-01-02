@@ -10,7 +10,7 @@ I'm **Arda**, also known as **Tungarix**. I study Electrical & Electronics Engin
 
 **[Kağan](https://github.com/Aktenak/kagan)** is a Turkish AI assistant that runs on your own PC. It searches your notes when you ask, answers questions about a project folder in the terminal, and checks with you before deleting a file. Trial release for Windows.
 
-**[Yıldırım](https://huggingface.co/Aktenak/Kagan-Yildirim-4B)** is the model inside Kağan, fine-tuned by us on Gemma 4 E4B and small enough for an 8 GB graphics card. Version 0.9 scored 66.7% on a 150-question exam it never saw in training; the previous version got 55.6%. It still makes mistakes, and [the benchmark page](https://aktenak.tech/en/yildirim-benchmark/) shows where.
+**[Yıldırım](https://huggingface.co/Aktenak/Kagan-Yildirim-4B)** is the model inside Kağan, fine-tuned by us on Gemma 4 E4B and small enough for an 8 GB graphics card. Version 1.0 makes things up less often than 0.9 and is more willing to say it doesn't know. On a 150-question exam it never saw in training, it went from 62.8% to 70.9%, but it is behind 0.9 at math and at resisting hidden instructions. It still makes mistakes, and [the benchmark page](https://aktenak.tech/en/yildirim-benchmark/) shows where.
 
 | | What it does | Runs on |
 | :--- | :--- | :--- |
